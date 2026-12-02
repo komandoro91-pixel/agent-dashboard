@@ -942,5 +942,9 @@
   {
     "date": "2026-11-30",
     "note": "Neon dot-pulse on timeline timestamp"
+  },
+  {
+    "date": "2026-12-02",
+    "note": "Neon glow trail on active tab underline"
   }
 ]
