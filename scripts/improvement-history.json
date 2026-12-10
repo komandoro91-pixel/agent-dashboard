@@ -970,5 +970,9 @@
   {
     "date": "2026-12-08",
     "note": "Neon skeleton shimmer on loading states"
+  },
+  {
+    "date": "2026-12-10",
+    "note": "Prismatic border shimmer on metric cards"
   }
 ]
