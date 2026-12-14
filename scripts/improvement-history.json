@@ -974,5 +974,9 @@
   {
     "date": "2026-12-10",
     "note": "Prismatic border shimmer on metric cards"
+  },
+  {
+    "date": "2026-12-14",
+    "note": "Neon icon float on timeline events"
   }
 ]
