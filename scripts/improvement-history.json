@@ -978,5 +978,9 @@
   {
     "date": "2026-12-14",
     "note": "Neon icon float on timeline events"
+  },
+  {
+    "date": "2026-12-15",
+    "note": "Neon scanline shimmer on sidebar panels"
   }
 ]
