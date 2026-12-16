@@ -982,5 +982,9 @@
   {
     "date": "2026-12-15",
     "note": "Neon scanline shimmer on sidebar panels"
+  },
+  {
+    "date": "2026-12-16",
+    "note": "Neon glow pulse on status badge dots"
   }
 ]
