@@ -994,5 +994,9 @@
   {
     "date": "2026-12-18",
     "note": "Neon glow text shimmer on headings"
+  },
+  {
+    "date": "2026-12-19",
+    "note": "Neon glow sweep on row hover"
   }
 ]
