@@ -22,6 +22,12 @@
     0%{background-position:0% 0%;}
     100%{background-position:300% 0%;}
   }
+  /* Neon glint sweep on sidebar nav items */
+  [class*='nav'] [class*='item'],[class*='sidebar'] a,[class*='sidebar'] [class*='link'],[class*='menu'] [class*='item']{position:relative;overflow:hidden;}
+  [class*='nav'] [class*='item']::before,[class*='sidebar'] a::before,[class*='sidebar'] [class*='link']::before,[class*='menu'] [class*='item']::before{content:'';position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(34,211,238,.18),rgba(129,140,248,.22),transparent);transform:skewX(-18deg);pointer-events:none;opacity:0;transition:opacity .2s;}
+  [class*='nav'] [class*='item']:hover::before,[class*='sidebar'] a:hover::before,[class*='sidebar'] [class*='link']:hover::before,[class*='menu'] [class*='item']:hover::before{opacity:1;animation:nav-glint .55s ease forwards;}
+  @keyframes nav-glint{0%{left:-100%;opacity:1;}100%{left:140%;opacity:0;}}
+
   /* Active tab underline neon trail */
   [class*='tab'][class*='active']::after,
   [class*='tab'].active::after,
