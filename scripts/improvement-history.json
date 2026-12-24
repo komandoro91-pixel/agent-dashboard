@@ -1014,5 +1014,9 @@
   {
     "date": "2026-12-23",
     "note": "Neon glint sweep on sidebar nav items"
+  },
+  {
+    "date": "2026-12-24",
+    "note": "Neon frost glow on card focus ring"
   }
 ]
