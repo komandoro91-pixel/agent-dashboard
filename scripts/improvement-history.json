@@ -1022,5 +1022,9 @@
   {
     "date": "2026-12-25",
     "note": "Neon tooltip glow on hover hints"
+  },
+  {
+    "date": "2026-12-26",
+    "note": "Neon scrollbar track glow on panels"
   }
 ]
