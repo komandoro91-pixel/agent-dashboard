@@ -1042,5 +1042,9 @@
   {
     "date": "2026-12-30",
     "note": "Neon icon badge counter bounce glow"
+  },
+  {
+    "date": "2026-12-31",
+    "note": "Neon pulse ring on active status dots"
   }
 ]
