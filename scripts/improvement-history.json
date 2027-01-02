@@ -1050,5 +1050,9 @@
   {
     "date": "2027-01-01",
     "note": "Neon gradient border shimmer on cards"
+  },
+  {
+    "date": "2027-01-02",
+    "note": "Neon cursor trail glow on interactive elements"
   }
 ]
